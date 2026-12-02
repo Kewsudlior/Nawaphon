@@ -1,27 +1,34 @@
-# 👋 ยินดีต้อนรับสู่เว็บไซต์ส่วนตัวของฉัน
 
-## นวพล ปานประเสริฐแสง (Nawaphon Panprasertsang)        
+# 👋 Hi, My Name is Nawaphon Panprasertsang
 
-💻 Frontend Developer | 📱 Mobile Application Developer
+Welcome to my GitHub profile!
 
-ยินดีต้อนรับเข้าสู่เว็บไซต์ส่วนตัวของฉัน เว็บไซต์นี้รวบรวมข้อมูลเกี่ยวกับประวัติส่วนตัว ทักษะ ความสามารถ และผลงานต่าง ๆ ของฉัน
-
----
-
-## ✨ เลือกดูข้อมูลที่ต้องการ
-
-### 👤 ประวัติส่วนตัว (My Profile)
-
-ทำความรู้จักกับฉันเพิ่มเติม ทั้งประวัติส่วนตัว ทักษะ ความสามารถ และประสบการณ์ด้านการพัฒนาซอฟต์แวร์
-
-**→ [ดูประวัติส่วนตัว](./profile)**
+📱 Mobile Application Developer
 
 ---
 
-### 📚 งานที่ได้รับมอบหมาย (My Works)
+### 👨‍💻 About Me
 
-รวบรวมผลงาน โปรเจกต์ และงานที่ได้รับมอบหมาย รวมถึงกิจกรรมการเรียนรู้ต่าง ๆ
+Computer Science student interested in **Mobile Application Development**.
 
-**→ [ดูผลงานทั้งหมด](./Confusion)** 
+I enjoy learning new technologies and improving my mobile application development skills through hands-on projects. I am interested in creating mobile applications that are functional, user-friendly, and practical.
 
 ---
+
+### 🧠 Skills
+
+📱 **Mobile Application Development**
+- Kotlin
+- Android Development
+- Android Studio
+
+---
+
+### 🛠 Tools
+
+- Android Studio
+- Git & GitHub
+
+---
+
+⭐ Thanks for visiting my profile!
