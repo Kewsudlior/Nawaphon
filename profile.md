@@ -1,7 +1,7 @@
 
 # 👋 Hi, My Name is Nawaphon Panprasertsang
 
-![Profile picture of Wutthinan](profile/Kew.jpg)
+![Profile picture of Nawaphon](profile/Kew.jpg)
 
 Welcome to my GitHub profile!
 
