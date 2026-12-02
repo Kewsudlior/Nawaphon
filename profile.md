@@ -1,6 +1,8 @@
 
 # 👋 Hi, My Name is Nawaphon Panprasertsang
 
+![Profile picture of Wutthinan](profile/profile.jpg)
+
 Welcome to my GitHub profile!
 
 📱 Mobile Application Developer
